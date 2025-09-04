@@ -1,0 +1,7 @@
+.btnDelete{
+    background-color: red;
+    color: black;
+}
+.btnDelete:hover{
+    background-color: blue;
+}
